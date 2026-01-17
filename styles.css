@@ -1,0 +1,66 @@
+*{
+    font-family: 'Times New Roman', Times, serif;
+    margin: 0;
+    padding: 0;
+}
+
+body{
+    background-color: gray;
+}
+
+header{
+    text-align: center;
+}
+
+.login{
+    text-align: center;
+    background-color: rgb(160, 153, 153);
+    height: 250px;
+    width: 25%;
+    margin-left:auto;
+    margin-right: auto;
+    padding: 5%;
+    border: 2px solid;
+    border-radius: 5px;
+}
+
+.login > input{
+    padding: 3px;
+    font-size: larger;
+}
+
+.email-user-input{
+    display: block;
+    height: 25px;
+    width: 100%;
+    border: none;
+    border-radius: 5px;
+    margin-bottom: 10%;
+}
+
+.senha-user-input{
+    display: block;
+    height: 25px;
+    width: 100%;
+    border: none;
+    border-radius: 5px;
+    margin-bottom: 10%;
+}
+
+.entrar-input{
+    
+    text-align: center;
+    height: 15%;
+    width: 50%;
+    border: 3px black solid;
+    border-radius: 5px;
+    background-color: rgb(196, 196, 196);
+    
+}
+
+.entrar-input:hover{
+    background-color: #2B2B2B;
+    border-color: #2B1414;
+}
+
+
